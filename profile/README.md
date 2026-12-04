@@ -15,7 +15,7 @@
 
   <p>Windows 11, or Windows 10 version 1803 or later, 64-bit (x64). Free for 7 days, with no card and no email.</p>
 
-  <p>Latest version: <strong>1.1.9</strong>, released November 22, 2026.</p>
+  <p>Latest version: <strong>1.2.0</strong>, released December 4, 2026.</p>
 
   <p>
     <a href="https://x.com/CapyWatcherApp"><img src="https://img.shields.io/badge/X-CapyWatcherApp-000000?style=flat-square&logo=x&logoColor=white" alt="Follow @CapyWatcherApp on X"></a>
@@ -33,11 +33,11 @@
 ## What it does
 
 - **The right-click answer.** See which program created a new file, when, for which user, and which program started it.
-- **History by program.** Every file one program created, searchable, filtered and saved as a CSV file.
+- **History by program.** Every file one program created, searchable, filtered and saved as a CSV file, with the last program that changed each one.
 - **What your AI agent wrote.** A file written by `node.exe` also names the agent that started it, such as `claude.exe`.
 - **What’s using this file.** See which programs hold a file or folder, and close them from there.
 - **Only the folders you choose,** on any drive in your computer.
-- **Locks and delete alerts.** Lock a tracked folder against deletes, get a notification naming the program that’s deleting its files, or both.
+- **Locks, delete alerts and edit alerts.** Lock a tracked folder against deletes, and get a notification naming the program that deletes or changes its files.
 - **Your history stays on your computer, encrypted.** Only two checks go online: the update check and the license check.
 
 ## Price
