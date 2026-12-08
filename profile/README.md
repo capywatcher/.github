@@ -11,7 +11,13 @@
 
   <p>For people who run AI coding agents such as Claude Code, Codex or Cursor, for Windows power users with mystery files, and for anyone who wants to know which installer, game or download put a file on their computer.</p>
 
-  <p><a href="https://capywatcher.com/">Official CapyWatcher website</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/en/download">Download the free trial</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/en/pricing">See pricing</a> &nbsp;·&nbsp; <a href="https://github.com/capywatcher/capywatcher">See all features</a></p>
+  <p><a href="https://apps.microsoft.com/detail/xpdn41dl68vztm"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/en-light.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/en-dark.svg">
+    <img src="https://raw.githubusercontent.com/capywatcher/capywatcher/main/images/store/en-dark.svg" height="48" alt="Download from the Microsoft Store">
+  </picture></a></p>
+
+  <p><a href="https://apps.microsoft.com/detail/xpdn41dl68vztm">Get it from the Microsoft Store</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/">Official CapyWatcher website</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/en/download">Download the free trial</a> &nbsp;·&nbsp; <a href="https://capywatcher.com/en/pricing">See pricing</a> &nbsp;·&nbsp; <a href="https://github.com/capywatcher/capywatcher">See all features</a></p>
 
   <p>Windows 11, or Windows 10 version 1803 or later, 64-bit (x64). Free for 7 days, with no card and no email.</p>
 
